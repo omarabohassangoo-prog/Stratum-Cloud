@@ -1,6 +1,6 @@
 {
-  "name": "Enterprise Environment & Services Manager",
-  "description": "Centralized bilingual (Arabic RTL / English LTR) TypeScript system for managing, validating, testing, securing, and monitoring 75 enterprise cloud service categories and environment configurations.",
+  "name": "Stratum Cloud",
+  "description": "Bilingual Arabic and English enterprise cloud platform for service management, environment configuration, SQLite-backed operations, and website administration.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "templateOnly": true,
+  "salesEnabled": false,
+  "currency": "USD",
+  "plans": [
+    {
+      "id": "individual",
+      "priceMinorUnits": null,
+      "billingPeriods": [],
+      "limits": {
+        "users": 1,
+        "deviceActivations": null,
+        "deployments": null,
+        "domains": null
+      },
+      "approvalStatus": "requires-owner-approval"
+    },
+    {
+      "id": "professional",
+      "priceMinorUnits": null,
+      "billingPeriods": [],
+      "limits": {
+        "users": null,
+        "deviceActivations": null,
+        "deployments": null,
+        "domains": null
+      },
+      "approvalStatus": "requires-owner-approval"
+    },
+    {
+      "id": "business",
+      "priceMinorUnits": null,
+      "billingPeriods": [],
+      "limits": {
+        "users": null,
+        "deviceActivations": null,
+        "deployments": null,
+        "domains": null
+      },
+      "approvalStatus": "requires-owner-approval"
+    },
+    {
+      "id": "enterprise",
+      "quoteRequired": true,
+      "priceMinorUnits": null,
+      "billingPeriods": [],
+      "limits": {
+        "users": null,
+        "deviceActivations": null,
+        "deployments": null,
+        "domains": null
+      },
+      "approvalStatus": "requires-owner-approval"
+    },
+    {
+      "id": "oem-redistribution",
+      "quoteRequired": true,
+      "priceMinorUnits": null,
+      "billingPeriods": [],
+      "limits": {
+        "users": null,
+        "deviceActivations": null,
+        "deployments": null,
+        "domains": null
+      },
+      "approvalStatus": "requires-separate-written-authorization"
+    }
+  ]
+}

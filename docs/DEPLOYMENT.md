@@ -25,7 +25,7 @@ docker compose pull
 docker compose up -d --no-build
 ```
 
-The service listens on port `3000`; put it behind a TLS-terminating reverse proxy before exposing it publicly. The Compose file persists the SQLite database, backups, and application storage in named Docker volumes (`ems-data` and `app-storage`). Back up those volumes independently of the container image.
+The service listens on port `3000`, bound to host loopback (`127.0.0.1`) so it is not directly exposed to the Internet. Forward traffic to it from a host-based TLS-terminating reverse proxy. The Compose file persists the SQLite database, backups, and application storage in named Docker volumes (`ems-data` and `app-storage`). Back up those volumes independently of the container image.
 
 Check service readiness with `curl http://localhost:3000/health`. The container also has a Docker health check. To update, pull the new image and run `docker compose up -d --no-build`.
 
