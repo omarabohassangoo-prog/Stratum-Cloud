@@ -1,0 +1,11 @@
+{
+  "title": "Platform Maintenance",
+  "scheduled": "Scheduled Maintenance",
+  "emergency": "Emergency Maintenance",
+  "countdownLabel": "Estimated Time Remaining",
+  "progressLabel": "Progress",
+  "adminAccess": "Administrator Access Available",
+  "updatesTitle": "Status Updates",
+  "historyTitle": "Maintenance History",
+  "completed": "Maintenance Completed"
+}

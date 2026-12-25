@@ -1,0 +1,12 @@
+{
+  "heading": "We couldn't complete that request",
+  "referenceLabel": "Reference ID",
+  "safeNote": "Internal details, stack traces, and credentials are never shown.",
+  "actions": {
+    "home": "Return to Home",
+    "status": "Check System Status",
+    "support": "Contact Support",
+    "retry": "Try Again",
+    "signIn": "Sign In"
+  }
+}

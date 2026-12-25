@@ -1,0 +1,11 @@
+{
+  "title": "صيانة المنصة",
+  "scheduled": "صيانة مجدولة",
+  "emergency": "صيانة طارئة",
+  "countdownLabel": "الوقت المتبقي المقدر",
+  "progressLabel": "نسبة الإنجاز",
+  "adminAccess": "دخول المسؤولين متاح",
+  "updatesTitle": "تحديثات الحالة",
+  "historyTitle": "سجل الصيانة",
+  "completed": "اكتملت الصيانة"
+}

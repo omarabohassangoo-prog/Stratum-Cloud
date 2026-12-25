@@ -1,0 +1,38 @@
+{
+  "hero": {
+    "title": "Enterprise Cloud Services, Built Modular and Governed End-to-End",
+    "subtitle": "Deploy, configure, monitor, and scale 75 independent cloud service APIs with strict secret isolation, bilingual RTL/LTR administration, and honest real-time health probes.",
+    "primaryCta": "Start Free Trial",
+    "secondaryCta": "Explore Platform"
+  },
+  "metrics": {
+    "serviceCategories": "Service Categories",
+    "envVariables": "Managed Config Keys",
+    "versionedApis": "Versioned REST APIs",
+    "localesSupported": "Languages (RTL/LTR)"
+  },
+  "sections": {
+    "capabilities": "Core Platform Capabilities",
+    "liveStatus": "Live Infrastructure Status",
+    "latestArticles": "Latest Engineering Insights",
+    "faq": "Frequently Asked Questions",
+    "readyToStart": "Ready to govern your cloud stack with clarity?"
+  },
+  "consent": {
+    "title": "Privacy & Cookie Preferences",
+    "description": "We use essential cookies to keep the platform secure. Optional analytics and advertising cookies are only enabled with your explicit consent. We respect Do Not Track signals.",
+    "essential": "Strictly Necessary",
+    "analytics": "First-Party Analytics",
+    "advertising": "Advertising (Google AdSense)",
+    "savePreferences": "Save Preferences"
+  },
+  "contact": {
+    "title": "Contact Our Engineering Team",
+    "name": "Full Name",
+    "email": "Work Email",
+    "company": "Organization",
+    "topic": "Topic",
+    "message": "How can we help?",
+    "sent": "Thank you. Your inquiry has been recorded securely."
+  }
+}
