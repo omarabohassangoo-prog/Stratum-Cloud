@@ -1,0 +1,11 @@
+.git
+.github
+.ems-data
+storage
+node_modules
+dist
+coverage
+.env
+.env.*
+!.env.example
+*.log
